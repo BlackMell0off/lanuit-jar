@@ -1,0 +1,59 @@
+{
+ "version": 1,
+ "name": "S'allonger",
+ "author": "La Nuit apprend",
+ "description": "Sur le dos, les yeux au ciel.",
+ "emote": {
+  "beginTick": 0,
+  "endTick": 80,
+  "stopTick": 86,
+  "isLoop": "true",
+  "returnTick": 14,
+  "degrees": false,
+  "moves": [
+   {
+    "tick": 0,
+    "easing": "EASEINOUTSINE",
+    "turn": 0,
+    "body": {
+     "pitch": 0,
+     "y": 0
+    }
+   },
+   {
+    "tick": 14,
+    "easing": "EASEINOUTSINE",
+    "turn": 0,
+    "body": {
+     "pitch": -1.5,
+     "y": -0.45
+    }
+   },
+   {
+    "tick": 14,
+    "easing": "EASEINOUTSINE",
+    "turn": 0,
+    "rightArm": {
+     "roll": 0.3
+    }
+   },
+   {
+    "tick": 14,
+    "easing": "EASEINOUTSINE",
+    "turn": 0,
+    "leftArm": {
+     "roll": -0.3
+    }
+   },
+   {
+    "tick": 80,
+    "easing": "EASEINOUTSINE",
+    "turn": 0,
+    "body": {
+     "pitch": -1.5,
+     "y": -0.45
+    }
+   }
+  ]
+ }
+}

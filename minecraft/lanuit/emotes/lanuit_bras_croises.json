@@ -1,0 +1,76 @@
+{
+ "version": 1,
+ "name": "Croiser les bras",
+ "author": "La Nuit apprend",
+ "description": "J'attends.",
+ "emote": {
+  "beginTick": 0,
+  "endTick": 60,
+  "stopTick": 66,
+  "isLoop": "true",
+  "returnTick": 8,
+  "degrees": false,
+  "moves": [
+   {
+    "tick": 0,
+    "easing": "EASEINOUTSINE",
+    "turn": 0,
+    "rightArm": {
+     "pitch": 0,
+     "yaw": 0,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 0,
+    "easing": "EASEINOUTSINE",
+    "turn": 0,
+    "leftArm": {
+     "pitch": 0,
+     "yaw": 0,
+     "roll": 0
+    }
+   },
+   {
+    "tick": 8,
+    "easing": "EASEINOUTSINE",
+    "turn": 0,
+    "rightArm": {
+     "pitch": -1.0,
+     "yaw": -0.75,
+     "bend": 1.7
+    }
+   },
+   {
+    "tick": 8,
+    "easing": "EASEINOUTSINE",
+    "turn": 0,
+    "leftArm": {
+     "pitch": -0.9,
+     "yaw": 0.75,
+     "bend": 1.7
+    }
+   },
+   {
+    "tick": 60,
+    "easing": "EASEINOUTSINE",
+    "turn": 0,
+    "rightArm": {
+     "pitch": -1.0,
+     "yaw": -0.75,
+     "bend": 1.7
+    }
+   },
+   {
+    "tick": 60,
+    "easing": "EASEINOUTSINE",
+    "turn": 0,
+    "leftArm": {
+     "pitch": -0.9,
+     "yaw": 0.75,
+     "bend": 1.7
+    }
+   }
+  ]
+ }
+}
