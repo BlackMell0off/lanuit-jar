@@ -1,4 +1,4 @@
-6abb7f6ca4c1f5c6e32c7377b5713e6bb171bf225a6a70d04423274e2afeb782	55508440	lanuit.jar	lanuit/mods/lanuit-0.1.0.jar
+56ee74cd6a3e210f4b5edf84b2d92f09fa1da49735adb47f187265e6b0b89794	55514493	lanuit.jar	lanuit/mods/lanuit-0.1.0.jar
 2821320c8bfeeac818dbccd91852001749ba46bc830d0d76ee368bb1eba001a3	2838	minecraft/versions/fabric-loader-0.20.1-26.3/fabric-loader-0.20.1-26.3.json	versions/fabric-loader-0.20.1-26.3/fabric-loader-0.20.1-26.3.json
 50125e336c383688403e2fb24c5d88af82cd4b64288359ea5323288afe258f95	663905	minecraft/lanuit/mods/e4mc-fabric-6.2.3-modern.jar	lanuit/mods/e4mc-fabric-6.2.3-modern.jar
 46e281d928c9806c06b73eb4185a185ff085a8dfa42c974c98b4251f7b12c8c8	2246411	minecraft/lanuit/mods/emotecraft-for-MC26.3-3.5.0-b.build.179.jar	lanuit/mods/emotecraft-for-MC26.3-3.5.0-b.build.179.jar
